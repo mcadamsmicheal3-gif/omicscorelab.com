@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Biological Data Analysis (BDA) - Advanced computational and analytical solutions for genomics, transcriptomics, and proteomics research.">
+    <title>Omics CoreLab | Biological Data Analysis Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Kufi+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <img src="assets/logo_nav.png" alt="Omics CoreLab">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" data-i18n="nav_about">About</a></li>
+                <li><a href="#genomics" data-i18n="nav_genomics">Genomics</a></li>
+                <li><a href="#transcriptomics" data-i18n="nav_transcriptomics">Transcriptomics</a></li>
+                <li><a href="#proteomics" data-i18n="nav_proteomics">Proteomics</a></li>
+                <li><a href="#team" data-i18n="nav_team">Our Team</a></li>
+                <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span class="theme-icon-sun">☀️</span>
+                    <span class="theme-icon-moon">🌙</span>
+                    <span class="theme-slider"></span>
+                </button>
+                <button class="lang-btn" id="langToggle" aria-label="Toggle language">
+                    <span class="lang-text">عربي</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="dna-helix"></div>
+            <div class="floating-particles" id="particles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-logo">
+                <img src="assets/logo_hero.png" alt="Omics CoreLab">
+            </div>
+            <div class="hero-badge" data-i18n="hero_badge">Advanced Bioinformatics Platform</div>
+            <h1 data-i18n="hero_title">Transforming Biological Data Into Meaningful Insights</h1>
+            <p class="hero-subtitle" data-i18n="hero_subtitle">Comprehensive bioinformatics and computational biology services for genomics, transcriptomics, proteomics, and beyond.</p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary" data-i18n="hero_cta">Get Started</a>
+                <a href="#about" class="btn btn-outline" data-i18n="hero_learn">Learn More</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="150">0</span><span>+</span>
+                    <span class="stat-label" data-i18n="stat_projects">Projects Completed</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="40">0</span><span>+</span>
+                    <span class="stat-label" data-i18n="stat_clients">Research Partners</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="10">0</span><span>+</span>
+                    <span class="stat-label" data-i18n="stat_years">Years Experience</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="about_tag">Who We Are</span>
+                <h2 data-i18n="about_title">About BDA</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p data-i18n="about_p1">Biological Data Analysis (BDA) provides comprehensive bioinformatics and computational biology services to support research in genomics, transcriptomics, proteomics, and related fields.</p>
+                    <p data-i18n="about_p2">Our goal is to transform complex biological data into meaningful insights using advanced analytical tools, robust pipelines, and expert interpretation.</p>
+                    <p data-i18n="about_p3">We assist researchers, laboratories, and institutions in accelerating discoveries and improving scientific outcomes.</p>
+                </div>
+                <div class="about-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">🔬</div>
+                        <h3 data-i18n="feat1_title">Expert Analysis</h3>
+                        <p data-i18n="feat1_desc">Advanced computational pipelines powered by domain expertise.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <h3 data-i18n="feat2_title">Data-Driven</h3>
+                        <p data-i18n="feat2_desc">Robust statistical methods for reliable, reproducible results.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🧪</div>
+                        <h3 data-i18n="feat3_title">Full Pipeline</h3>
+                        <p data-i18n="feat3_desc">End-to-end solutions from raw data to publication-ready insights.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🤝</div>
+                        <h3 data-i18n="feat4_title">Collaborative</h3>
+                        <p data-i18n="feat4_desc">Partnering with researchers to drive impactful discoveries.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Genomics Section -->
+    <section class="section section-alt" id="genomics">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="genomics_tag">DNA-Level Analysis</span>
+                <h2 data-i18n="genomics_title">Genomic Services</h2>
+                <p class="section-desc" data-i18n="genomics_desc">Comprehensive DNA-level analysis and genomic data interpretation services.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon-wrap"><span class="service-icon">🧬</span></div>
+                    <h3 data-i18n="wgs_title">Whole Genome Sequencing</h3>
+                    <p data-i18n="wgs_desc">Comprehensive analysis of complete genomic DNA to identify genetic variations, mutations, and structural changes.</p>
+                    <div class="service-tags">
+                        <span>WGS</span><span>Variant Calling</span><span>Structural Analysis</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-wrap"><span class="service-icon">🦠</span></div>
+                    <h3 data-i18n="meta_title">Metagenomics</h3>
+                    <p data-i18n="meta_desc">Study of genetic material recovered directly from environmental samples to analyze microbial communities without culturing.</p>
+                    <div class="service-tags">
+                        <span>Environmental DNA</span><span>Microbial Diversity</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-wrap"><span class="service-icon">🔍</span></div>
+                    <h3 data-i18n="micro_title">Microbiome Analysis</h3>
+                    <p data-i18n="micro_desc">Profiling of microbial populations in various environments to understand composition, diversity, and functional roles.</p>
+                    <div class="service-tags">
+                        <span>Gut Microbiome</span><span>16S rRNA</span><span>Diversity</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transcriptomics Section -->
+    <section class="section" id="transcriptomics">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="trans_tag">RNA-Level Analysis</span>
+                <h2 data-i18n="trans_title">Transcriptomic Services</h2>
+                <p class="section-desc" data-i18n="trans_desc">RNA-level analysis to study gene expression and regulation.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon-wrap"><span class="service-icon">📈</span></div>
+                    <h3 data-i18n="rnaseq_title">RNA Sequencing (RNA-Seq)</h3>
+                    <p data-i18n="rnaseq_desc">Quantitative and qualitative analysis of RNA transcripts to evaluate gene expression patterns.</p>
+                    <div class="service-tags">
+                        <span>Gene Expression</span><span>Differential Analysis</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-wrap"><span class="service-icon">🧫</span></div>
+                    <h3 data-i18n="mirna_title">MicroRNA Analysis</h3>
+                    <p data-i18n="mirna_desc">Identification and functional analysis of small non-coding RNAs involved in gene regulation.</p>
+                    <div class="service-tags">
+                        <span>miRNA</span><span>Gene Regulation</span><span>Small RNA</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-wrap"><span class="service-icon">🔗</span></div>
+                    <h3 data-i18n="ncrna_title">Coding & Non-coding RNA</h3>
+                    <p data-i18n="ncrna_desc">Comprehensive profiling of mRNA and non-coding RNA species to understand transcriptional complexity.</p>
+                    <div class="service-tags">
+                        <span>mRNA</span><span>lncRNA</span><span>Transcriptome</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proteomics Section -->
+    <section class="section section-alt" id="proteomics">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="prot_tag">Protein & Metabolic Analysis</span>
+                <h2 data-i18n="prot_title">Proteomic Services</h2>
+                <p class="section-desc" data-i18n="prot_desc">Protein-level and metabolic analyses for comprehensive biological understanding.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon-wrap"><span class="service-icon">🔬</span></div>
+                    <h3 data-i18n="protseq_title">Protein Sequencing</h3>
+                    <p data-i18n="protseq_desc">Identification and characterization of proteins to understand structure, function, and interactions.</p>
+                    <div class="service-tags">
+                        <span>Mass Spectrometry</span><span>Protein ID</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-wrap"><span class="service-icon">🎯</span></div>
+                    <h3 data-i18n="tmetab_title">Targeted Metabolomics</h3>
+                    <p data-i18n="tmetab_desc">Quantitative analysis of specific metabolites of interest for focused research objectives.</p>
+                    <div class="service-tags">
+                        <span>Quantitative</span><span>Biomarkers</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-wrap"><span class="service-icon">🌐</span></div>
+                    <h3 data-i18n="umetab_title">Untargeted Metabolomics</h3>
+                    <p data-i18n="umetab_desc">Global profiling of metabolites to discover novel biomarkers and metabolic pathways.</p>
+                    <div class="service-tags">
+                        <span>Discovery</span><span>Pathway Analysis</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section" id="team">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="team_tag">The Experts</span>
+                <h2 data-i18n="team_title">Our Team</h2>
+                <p class="section-desc" data-i18n="team_desc">Meet the researchers and experts driving BDA forward.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-avatar">
+                        <img src="assets/team1.png" alt="Dr. Ahmed Hassan" loading="lazy">
+                    </div>
+                    <h3>Dr. Ahmed Hassan</h3>
+                    <span class="team-role" data-i18n="team1_role">Bioinformatics Specialist</span>
+                    <p data-i18n="team1_bio">Over 10 years of experience in genomic data analysis, specializing in NGS pipelines and variant analysis.</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">
+                        <img src="assets/team2.png" alt="Dr. Sara Ali" loading="lazy">
+                    </div>
+                    <h3>Dr. Sara Ali</h3>
+                    <span class="team-role" data-i18n="team2_role">Molecular Biologist</span>
+                    <p data-i18n="team2_bio">Focuses on transcriptomics and RNA biology, with extensive experience in RNA-Seq and gene expression studies.</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">
+                        <img src="assets/team3.png" alt="Dr. Omar Khalid" loading="lazy">
+                    </div>
+                    <h3>Dr. Omar Khalid</h3>
+                    <span class="team-role" data-i18n="team3_role">Proteomics Expert</span>
+                    <p data-i18n="team3_bio">Specializes in protein identification and metabolomics, contributing to biomarker discovery and systems biology.</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">
+                        <img src="assets/team4.png" alt="Dr. Lina Mahmood" loading="lazy">
+                    </div>
+                    <h3>Dr. Lina Mahmood</h3>
+                    <span class="team-role" data-i18n="team4_role">Data Scientist</span>
+                    <p data-i18n="team4_bio">Applies machine learning and statistical modeling to large-scale biological datasets for predictive analysis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="contact_tag">Get In Touch</span>
+                <h2 data-i18n="contact_title">Contact Us</h2>
+                <p class="section-desc" data-i18n="contact_desc">Ready to transform your biological data? Let's discuss your project.</p>
+            </div>
+            <div class="contact-grid">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name" data-i18n="form_name">Full Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email" data-i18n="form_email">Email Address</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" required placeholder=" ">
+                        <label for="subject" data-i18n="form_subject">Subject</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" required placeholder=" "></textarea>
+                        <label for="message" data-i18n="form_message">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" data-i18n="form_send">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">📧</div>
+                        <h4 data-i18n="info_email_title">Email</h4>
+                        <p>contact@bda-services.com</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <h4 data-i18n="info_location_title">Location</h4>
+                        <p data-i18n="info_location">Available Worldwide — Remote Services</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">🔗</div>
+                        <h4 data-i18n="info_social_title">Connect</h4>
+                        <div class="social-links">
+                            <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                            <a href="#" aria-label="Twitter">Twitter</a>
+                            <a href="#" aria-label="ResearchGate">ResearchGate</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="assets/logo_nav.png" alt="Omics CoreLab">
+                </div>
+                <p data-i18n="footer_text">© 2025 Biological Data Analysis. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
